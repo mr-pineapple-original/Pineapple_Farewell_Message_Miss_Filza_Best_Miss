@@ -1,0 +1,66 @@
+        body
+        {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background: linear-gradient(135deg, #888787, #767676);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .card
+        {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            max-width: 600px;
+            text-align: center;
+            animation: fadeIn 1.2s ease-in-out;
+        }
+        h1
+        {
+            font-size: 2.4rem;
+            color: #333;
+        }
+        p
+        {
+            font-size: 1.1rem;
+            color: #555;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+        .signature
+        {
+            margin-top: 30px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            color: #222;
+        }
+        @keyframes fadeIn
+        {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        /* @keyframes rainbow
+        {
+            0% { background-position: 0% 50%;}
+            50% { background-position: 100% 50%;}
+            100% {background-position: 0% 50%; }   
+        }
+        .card
+        {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 50vh;
+    
+            border: 5px solid greenyellow;
+            padding: 20px;
+            border-radius: 15px;
+
+            background: linear-gradient(225deg, red, orange, yellow, turquoise, cyan , blue, indigo, rgb(162, 0, 255), purple, orchid);
+            background-size: 1400% 1400%;
+            animation: rainbow 10s ease infinite;
+        } */
